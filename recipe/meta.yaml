@@ -3,7 +3,7 @@
 
 package:
   name: r-rphylip
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -14,7 +14,7 @@ source:
     - rconsense_readmultixx_20190123.patch
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
